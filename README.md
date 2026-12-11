@@ -12,8 +12,3 @@ Currently interested in **site reliability engineering** (SLOs, error budgets, i
 ## Languages, Tools & Frameworks
 
 I used to have a long list of tech that I have experience in, but at this point, I feel quite tech agnostic. Learnt the basics, feel pretty comfortable applying them everywhere :)
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IV-cmd&theme=gruvbox" height="180"/>
-  <img src="https://streak-stats.demolab.com?user=IV-cmd&theme=gruvbox&hide_border=true" height="180"/>
-</p>
